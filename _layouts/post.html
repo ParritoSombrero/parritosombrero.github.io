@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="box post">
+  <p class="meta">Added by {{ site.author }} on {{ page.date | date: "%Y-%m-%d" }}</p>
+  {{ content }}
+  <p><a href="{{ '/news/' | relative_url }}">&larr; All news</a></p>
+</article>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="left">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <a href="{{ '/news/' | relative_url }}">News</a>
+    </div>
+    <div class="right">
+      <a href="https://github.com/">GitHub</a>
+    </div>
+  </nav>
+
+  <header class="banner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  </header>
+
+  <h2 class="page-title">{{ page.title | default: "Home" }}</h2>
+
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
