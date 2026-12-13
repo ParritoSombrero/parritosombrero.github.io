@@ -1,0 +1,8 @@
+title: My Blog
+description: Notes on embedded systems, firmware and security
+author: Your Name
+# For a project site set baseurl to "/repo-name"; for username.github.io leave it empty
+baseurl: ""
+markdown: kramdown
+permalink: /:year/:month/:title/
+exclude: [README.md, Gemfile]

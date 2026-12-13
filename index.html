@@ -1,0 +1,36 @@
+---
+layout: default
+title: Home
+---
+<div class="columns">
+  <section class="box">
+    <p>Welcome to <strong>{{ site.title }}</strong>. {{ site.description }}.</p>
+
+    <p>This site is built with <em>Jekyll</em> and hosted on GitHub Pages. It contains:</p>
+    <ul>
+      <li>Posts and write-ups</li>
+      <li>Project pages (firmware, tools, experiments)</li>
+      <li>News items</li>
+    </ul>
+
+    <p>Please select the project you're interested in from the <a href="{{ '/projects/' | relative_url }}">List of Projects</a>.</p>
+
+    <p>Please also see these other sites:</p>
+    <ul>
+      <li>My <a href="https://github.com/">GitHub profile</a></li>
+      <li>My <a href="https://github.com/">source repositories</a></li>
+    </ul>
+  </section>
+
+  <section class="box">
+    <h3 class="box-title">Latest news</h3>
+    {% for post in site.posts limit:8 %}
+      <div class="news-item">
+        <a href="{{ post.url | relative_url }}">{% if post.category %}{{ post.category }}: {% endif %}{{ post.title }}</a>
+        {% if post.summary %}<div class="summary">{{ post.summary }}</div>{% endif %}
+        <div class="meta">Added by {{ site.author }} on {{ post.date | date: "%Y-%m-%d" }}</div>
+      </div>
+    {% endfor %}
+    <p><a href="{{ '/news/' | relative_url }}">View all news</a></p>
+  </section>
+</div>

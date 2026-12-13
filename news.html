@@ -1,0 +1,13 @@
+---
+layout: default
+title: News
+---
+<section class="box">
+  {% for post in site.posts %}
+    <div class="news-item">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.summary %}<div class="summary">{{ post.summary }}</div>{% endif %}
+      <div class="meta">Added by {{ site.author }} on {{ post.date | date: "%Y-%m-%d" }}</div>
+    </div>
+  {% endfor %}
+</section>
