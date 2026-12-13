@@ -1,5 +1,5 @@
 title: my technical blog
-description: Notes on embedded systems, security, hardware hacking, and microcontroller stuff on the TM4C123GXL and STM32H5F5J-DK.
+description: Notes on embedded systems, security, hardware hacking, and microcontroller stuff on the EK-TM4C123GXL and STM32H5F5J-DK.
 author: ParritoSombrero
 # For a project site set baseurl to "/repo-name"; for username.github.io leave it empty
 baseurl: ""
